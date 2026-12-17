@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">JARVIS AI</string>
+    <string name="accessibility_service_label">JARVIS AI Screen Control</string>
+    <string name="accessibility_service_description">Allows JARVIS AI to read non-sensitive visible screen text and perform taps, scrolls, and navigation when explicitly requested and confirmed by you. Password and OTP fields are automatically redacted and never accessed.</string>
+    <string name="firebase_notice_title">Sample AI Mode Active</string>
+    <string name="firebase_notice_body">Live Gemini AI reasoning requires Firebase AI Logic. Local command parsing, multilingual responses, Accessibility control, Voice, and Screen Capture are active using clearly labeled sample AI responses.</string>
+    <string name="emergency_stop">STOP</string>
+    <string name="nav_command">Command</string>
+    <string name="nav_screen">Screen &amp; Apps</string>
+    <string name="nav_security">Security</string>
+    <string name="mic_active_label">MIC LIVE</string>
+    <string name="screen_active_label">SCREEN LIVE</string>
+    <string name="projection_active_label">VISION LIVE</string>
+    <string name="offline_notice">Offline Mode — Internet disconnected. Local device control remains available.</string>
+    <string name="cd_emergency_stop">Emergency stop all JARVIS voice, screen, and automation actions</string>
+    <string name="cd_mic_button">Start or stop JARVIS voice listening</string>
+    <string name="cd_send_command">Send text command to JARVIS</string>
+    <string name="cd_jarvis_orb">JARVIS AI interactive status orb</string>
+</resources>
